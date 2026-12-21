@@ -16,14 +16,14 @@
         src: url('../fonts/Roboto-Slab-Regular.woff2') format('woff2');
 }
 
-.dnd5e.sheet.actor.warfare .window-content {
+.knw-army.sheet.actor.warfare .window-content {
   padding: 4px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.dnd5e.sheet.actor.warfare form {
+.knw-army.sheet.actor.warfare form {
   display: flex;
   align-items: center;
   justify-content: center;
