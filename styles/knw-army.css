@@ -265,7 +265,7 @@
   color: black;
   position: relative;
   width: 265px;
-  top: -537px;
+  top: -521px;
   left: 411px;
 }
 
@@ -291,10 +291,6 @@
   font: 400 10px 'Roboto', sans-serif;
   width: 3em;
   height: 11px;
-}
-
-.armyUnit-commander input.armyUnit-kingdom {
-  width: 7em;
 }
 
 label.armyUnit-mercenary-label {

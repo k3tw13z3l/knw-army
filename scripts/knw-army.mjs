@@ -580,9 +580,6 @@ Hooks.once("init", () => {
         }),
         mercenary: new fields.BooleanField({
           required: true, initial: false, label: "KNW.Warfare.Mercenary"
-        }),
-        kingdom: new fields.StringField({
-          initial: "", textSearch: true, label: "KNW.Warfare.Kingdom"
         })
       };
     }
