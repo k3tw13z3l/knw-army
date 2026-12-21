@@ -85,6 +85,7 @@
         "Instructions": "Enter a semicolon (;) separated list"
       },
       "Tier": "Tier",
+      "Mercenary": "Mercenary",
       "Conditions": {
         "Broken": "Broken",
         "Disbanded": "Disbanded",

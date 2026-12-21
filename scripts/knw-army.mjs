@@ -577,6 +577,9 @@ Hooks.once("init", () => {
         }),
         diminished: new fields.BooleanField({
           required: true, initial: false, label: "Hit hard"
+        }),
+        mercenary: new fields.BooleanField({
+          required: true, initial: false, label: "KNW.Warfare.Mercenary"
         })
       };
     }

@@ -84,7 +84,8 @@
         "SheetLabel": "Caractéristiques",
         "Instructions": "Entrez une liste séparée par des points-virgules (;)"
       },
-      "Tier": "Tier"
+      "Tier": "Tier",
+      "Mercenary": "Mercenaire"
     },
     "Organization": {
       "skills": {
