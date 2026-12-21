@@ -282,6 +282,11 @@
   float: inline-end;
 }
 
+.armyUnit-commander span.armyUnit-mercenary {
+  font: 400 10px 'Roboto', sans-serif;
+  font-style: italic;
+}
+
 .armyUnit-commander input {
   font: 400 10px 'Roboto', sans-serif;
   width: 2em;
