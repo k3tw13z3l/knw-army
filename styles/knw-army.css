@@ -290,7 +290,7 @@
 .armyUnit-commander input[type="text"],
 .armyUnit-commander input:not([type]) {
   font: 400 10px 'Roboto', sans-serif;
-  width: 2em;
+  width: 3em;
   height: 11px;
 }
 
@@ -301,9 +301,10 @@
 }
 
 .armyUnit-commander input[type="checkbox"] {
-  width: auto;
-  height: auto;
+  width: 10px;
+  height: 10px;
   vertical-align: middle;
+  accent-color: #555;
 }
 
 .armyUnit-commander span {
