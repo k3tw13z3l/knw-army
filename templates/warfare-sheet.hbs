@@ -75,10 +75,13 @@
     </div>
     <div class="armyUnit-commander">
       {{#if system.config}}
+      <span class="commander">Kingdom: </span>
+      <input class='armyUnit-kingdom' type='text' name='system.kingdom' value='{{system.kingdom}}' /><br>
       <span class="commander">Unit Survived battles: </span>
       <input class='armyUnit-battles' type='text' name='system.battles' value='{{system.battles}}' data-dtype='Number' />
-      <label class="armyUnit-mercenary-label">Merc&nbsp;<input type="checkbox" name="system.mercenary" {{#if system.mercenary}}checked{{/if}}></label><br>
+      <label class="armyUnit-mercenary-label">Merc&nbsp;<span class="knw-toggle-track"></span><input type="checkbox" name="system.mercenary" {{#if system.mercenary}}checked{{/if}}></label><br>
       {{else}}
+      {{#if system.kingdom}}<span class="commander">Fealty:</span>&nbsp;<span>{{system.kingdom}}</span><br>{{/if}}
       <span class="commander">Commander</span>
       <span class="armyUnit-battles"><i data-tooltip="Survived Battles" class="fas fa-swords"></i>&nbsp;{{system.battles}}&nbsp;</span>
       {{#if system.mercenary}}<span class="armyUnit-mercenary" data-tooltip="Mercenary"><i class="fas fa-coins"></i></span>{{/if}}<br>

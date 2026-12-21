@@ -86,6 +86,7 @@
       },
       "Tier": "Tier",
       "Mercenary": "Mercenary",
+      "Kingdom": "Kingdom",
       "Conditions": {
         "Broken": "Broken",
         "Disbanded": "Disbanded",

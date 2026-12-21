@@ -265,7 +265,7 @@
   color: black;
   position: relative;
   width: 265px;
-  top: -521px;
+  top: -537px;
   left: 411px;
 }
 
@@ -287,24 +287,64 @@
   font-style: italic;
 }
 
-.armyUnit-commander input[type="text"],
-.armyUnit-commander input:not([type]) {
+.armyUnit-commander input[type="text"] {
   font: 400 10px 'Roboto', sans-serif;
   width: 3em;
   height: 11px;
 }
 
-.armyUnit-commander label.armyUnit-mercenary-label {
+.armyUnit-commander input.armyUnit-kingdom {
+  width: 7em;
+}
+
+label.armyUnit-mercenary-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
   font: 400 10px 'Roboto', sans-serif;
   font-style: italic;
   text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.75);
+  cursor: pointer;
+  vertical-align: middle;
 }
 
-.armyUnit-commander input[type="checkbox"] {
-  width: 10px;
+label.armyUnit-mercenary-label input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  width: 0 !important;
+  height: 0 !important;
+  pointer-events: none;
+}
+
+.knw-toggle-track {
+  display: inline-block;
+  width: 20px;
   height: 10px;
-  vertical-align: middle;
-  accent-color: #555;
+  background: #999;
+  border-radius: 5px;
+  position: relative;
+  flex-shrink: 0;
+  transition: background 0.15s;
+}
+
+.knw-toggle-track::after {
+  content: '';
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: white;
+  transition: left 0.15s;
+}
+
+label.armyUnit-mercenary-label:has(input:checked) .knw-toggle-track {
+  background: #4a7a5a;
+}
+
+label.armyUnit-mercenary-label:has(input:checked) .knw-toggle-track::after {
+  left: 11px;
 }
 
 .armyUnit-commander span {

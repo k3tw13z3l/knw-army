@@ -85,7 +85,8 @@
         "Instructions": "Entrez une liste séparée par des points-virgules (;)"
       },
       "Tier": "Tier",
-      "Mercenary": "Mercenaire"
+      "Mercenary": "Mercenaire",
+      "Kingdom": "Royaume"
     },
     "Organization": {
       "skills": {
