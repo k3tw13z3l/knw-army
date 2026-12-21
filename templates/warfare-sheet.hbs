@@ -76,8 +76,8 @@
     <div class="armyUnit-commander">
       {{#if system.config}}
       <span class="commander">Unit Survived battles: </span>
-      <input class='armyUnit-battles' type='text' name='system.battles' value='{{system.battles}}' data-dtype='Number' /><br>
-      <label class="armyUnit-mercenary-label"><input type="checkbox" name="system.mercenary" {{#if system.mercenary}}checked{{/if}}>&nbsp;{{localize 'KNW.Warfare.Mercenary'}}</label>
+      <input class='armyUnit-battles' type='text' name='system.battles' value='{{system.battles}}' data-dtype='Number' />
+      <label class="armyUnit-mercenary-label">Merc&nbsp;<input type="checkbox" name="system.mercenary" {{#if system.mercenary}}checked{{/if}}></label><br>
       {{else}}
       <span class="commander">Commander</span>
       <span class="armyUnit-battles"><i data-tooltip="Survived Battles" class="fas fa-swords"></i>&nbsp;{{system.battles}}&nbsp;</span>
